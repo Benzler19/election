@@ -1,0 +1,42 @@
+@import url("https://fonts.googleapis.com/css2?family=Rubik+Mono+One&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+Thai&family=Rubik+Mono+One&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Baloo+Bhai+2:wght@400..800&family=Baloo+Bhaijaan+2:wght@400..800&family=Noto+Sans+Thai&family=Rubik+Mono+One&display=swap");
+@layer tailwind-base, primereact, tailwind-utilities;
+
+@layer tailwind-base {
+  @tailwind base;
+}
+
+@layer tailwind-utilities {
+  @tailwind components;
+  @tailwind utilities;
+}
+
+@font-face{
+  font-family: "Regular";
+  src: local("Kollektif"),
+  url('./assets//font/Kollektif.ttf') format("truetype");
+}
+@font-face{
+  font-family: "Bold";
+  src: local("Kollektif-Bold"),
+  url('./assets//font/Kollektif-Bold.ttf') format("truetype");
+}
+@font-face{
+  font-family: "BoldItalic";
+  src: local("Kollektif-BoldItalic"),
+  url('./assets//font/Kollektif-BoldItalic.ttf') format("truetype");
+}
+@font-face{
+  font-family: "Italic";
+  src: local("Kollektif-Italic"),
+  url('./assets//font/Kollektif-Italic.ttf') format("truetype");
+}
+
+body,
+.font-css,
+.p-component,
+.p-placeholder {
+  font-family: Noto Sans Thai !important;
+}
+
